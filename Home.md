@@ -38,6 +38,11 @@
 
 > :diffupdate - re-scan the files for differences
 
+## General Vim
+* Copy filename paths to registers
+
+`:let @" = expand("%")>` This will copy the file name to the unamed register, then you can use good old p to paste it. and of course you can map this to a key for quicker use. `:nmap cp :let @" = expand("%")<cr>` You can also use this for full path `:let @" = expand("%:p")`
+
 # Linux
 ## SSH
 > cd ~ ; install -d -m 700 ~/.ssh ;
